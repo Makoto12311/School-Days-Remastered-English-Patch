@@ -1,4 +1,4 @@
-# School Days Remastered — English Translation Patch (v1.0)
+# School Days Remastered — English Translation Patch
 **Created by:** [Makoto12311]([https://github.com/Makoto12311/])
 
 > Thank you for checking out my English translation patch for *School Days Remastered*! Since the Remastered release didn't get an official English version, I put together this 1-click offline patch so everyone can play through the entire game smoothly in English without needing any external tools or internet connection. Enjoy!
