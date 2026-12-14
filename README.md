@@ -13,7 +13,7 @@
 ## Installation Instructions
 1. Download **`SchoolDays_Remastered_EN_Patch.exe`** from the [Releases](https://github.com) page.
 2. Run the installer and click **Next**.
-3. Choose **Administrator** (recommended for `(Program Files) or **Non-Administrator** (for `C:\Games` or custom folders) and click **Next**.
+3. Choose **Administrator** (recommended for `Program Files`) or **Non-Administrator** (for `C:\Games` or custom folders) and click **Next**.
 4. Click **Browse...** and select your **`School Days REMASTERED`** game folder (where **`School Days.exe`** is located).
 5. Click **Next** -> **Install**, then launch **`School Days.exe`** to play in English!
 
