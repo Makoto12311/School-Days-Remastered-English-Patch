@@ -4,7 +4,7 @@
 > Thank you for checking out my English translation patch for *School Days Remastered*! Since the Remastered release didn't get an official English version, I put together this 1-click offline patch so everyone can play through the entire game smoothly in English without needing any external tools or internet connection. Enjoy!
 
 ## Download
-👉 **[Download SchoolDays_Remastered_EN_Patch.exe (v1.0)](https://github.com)**
+👉 **[Download SchoolDays_Remastered_EN_Patch.exe](https://github.com)**
 
 ## Features
 - **Full Offline English Translation:** Over 214,000+ translated and normalized lines covering all story routes, choices, H-scenes, and UI menus—no internet connection or API keys required.
